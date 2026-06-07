@@ -1,0 +1,26 @@
+# JetBrains IDE files
+.idea/
+*.iml
+
+# DataGrip / database local files
+*.db
+*.sqlite
+*.sqlite3
+*.mv.db
+*.trace.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Environment files
+.env
